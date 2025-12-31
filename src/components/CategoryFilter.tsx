@@ -5,7 +5,7 @@ type Props = {
   onChange: (category: string) => void;
 };
 
-const categories = ["all", "Elektronik", "Aksesoris"];
+const categories = ["all", "Electronics", "Furniture"];
 
 export default function CategoryFilter({
   selected,
